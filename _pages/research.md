@@ -83,7 +83,7 @@ V. Deolankar, **A. Goli**, S. Sriram, P. K. Chintagunta.  [Available at SSRN](ht
 **Retail Pricing and Organizational Structure**  
 S. Tabanakov, **A. Goli**, P. K. Chintagunta.  [Available at SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4870276)
 
-**Gender Diversity on Cable News: An Analysis of On-Screen Talent and Viewership**  
+**Representation, Responsiveness, and Ratings in Cable News**  
 **A. Goli**, S. Mummalaneni.  [Available at SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4462592)
 
 ---
