@@ -91,5 +91,4 @@ S. Tabanakov, **A. Goli**, P. K. Chintagunta.  [Available at SSRN](https://paper
 ### *Industry Reports*
 
 **Foundational Models Could Transform Marketing Measurement**  
-**A. Goli**, J. Marrone  
 *Amazon Ads white paper*, 2025. [Available at Adweek](https://www.adweek.com/resource-library/the-next-evolution-of-marketing-measurement/)
