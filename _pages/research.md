@@ -62,7 +62,7 @@ P. Pad, A. Mousavi, **A. Goli**, F. Marvasti
 
 ### *Working Papers*
 
-**Uncertainty Calibration for Evaluating LLM Digital Twins**  
+**Accuracy, Uncertainty, and the Value of Consumer Data in LLM Digital Twins**  
 K. Huang, H. He, **A. Goli**.  [Available at SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682466)
 
 **Branded Product Recalls, Category Demand, and the Rise of Private Labels**  
@@ -87,3 +87,9 @@ S. Tabanakov, **A. Goli**, P. K. Chintagunta.  [Available at SSRN](https://paper
 **A. Goli**, S. Mummalaneni.  [Available at SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4462592)
 
 ---
+
+### *Industry Reports*
+
+**Foundational Models Could Transform Marketing Measurement**  
+**A. Goli**, J. Marrone  
+*Amazon Ads white paper*, 2025. [Available at Adweek](https://www.adweek.com/resource-library/the-next-evolution-of-marketing-measurement/)
